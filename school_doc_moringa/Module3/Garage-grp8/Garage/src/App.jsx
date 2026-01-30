@@ -25,7 +25,7 @@ function App() {
     <>
       <BrowserRouter>
         <UserContext.Provider value={{ user, setuser }}>
-          <nav className='nav'>
+          <nav className='nav-bar'>
             <link to="./Home">Home</link>
             <link to="./Servicecard">Service</link>
             <link to="./Store">Store</link>
