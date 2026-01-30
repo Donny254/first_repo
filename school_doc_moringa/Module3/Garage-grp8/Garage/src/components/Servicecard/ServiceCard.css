@@ -1,0 +1,25 @@
+.service-card{
+ display: flex;
+ flex-direction:column ;
+ border:1px #000 double ;
+ width: 25vw;   
+}
+
+.service-card img{
+    width: 25vw;
+    height: 33vh;
+}
+
+.service-card h3{
+text-align: center;
+}
+ 
+.service-card p{
+    text-align: center;
+}
+.bttn{
+    width: 10vw;
+    padding: auto;
+    background-color: black;
+    color: white;
+}
