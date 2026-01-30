@@ -13,7 +13,7 @@ import SearchBar from './components/SearchBar'
       </div>
       <SearchBar/>
       <div className='items-disply'>
-        
+         
       </div>
   </div>
   </>
