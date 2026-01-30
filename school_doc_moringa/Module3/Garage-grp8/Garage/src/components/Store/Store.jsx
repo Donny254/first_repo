@@ -1,9 +1,10 @@
 import React from 'react'
-import PrductCardList from './components/ProductCardList'
-import DarkMode from './components/DarkMode'
-import SearchBar from './components/SearchBar'
+import ProductCardList from './components/ProductCardList'
+
 
  function Store() {
+//  List of products to be displayed on the store
+
   return (
   <>
   <div className='store'>
@@ -13,6 +14,7 @@ import SearchBar from './components/SearchBar'
       </div>
       <SearchBar/>
       <div className='items-disply'>
+
         
       </div>
   </div>
