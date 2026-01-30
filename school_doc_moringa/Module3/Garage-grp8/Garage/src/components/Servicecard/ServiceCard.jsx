@@ -10,7 +10,7 @@ import SearchBar from './components/SearchBar'
 
     function handleClick(event){
         console.log(event)
-        console.log("New Booking")
+        console.log("New Booking Available")
 
     }
   return (
@@ -24,6 +24,7 @@ import SearchBar from './components/SearchBar'
         <p>{services.description}</p>
         <button className='bttn' onClick={handleClick}>Book Now</button>
     </div>
+
     </>
   )
 }
